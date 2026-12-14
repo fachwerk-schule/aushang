@@ -1,1 +1,1 @@
-Fassung 9 vom 09.12.2026
+Fassung 10 vom 14.12.2026
