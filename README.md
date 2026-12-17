@@ -1,1 +1,1 @@
-Fassung 10 vom 14.12.2026
+Fassung 11 vom 17.12.2026
