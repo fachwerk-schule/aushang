@@ -1,1 +1,1 @@
-Fassung 12 vom 24.12.2026
+Fassung 13 vom 25.12.2026
